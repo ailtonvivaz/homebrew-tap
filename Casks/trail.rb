@@ -1,8 +1,8 @@
 # Source of the cask in ailtonvivaz/homebrew-tap (Casks/trail.rb). The release workflow copies this
 # file there and rewrites only the `version` and `sha256` lines, so edit the cask HERE.
 cask "trail" do
-  version "0.3.1"
-  sha256 "41c6da12c6ca810be0e7a9ec7c32181757c473914510b9d0d82d426905a6ed52"
+  version "0.3.2"
+  sha256 "9c885ccdda3e71bcf3cf4e0d89131ad8921f4177db03afb13cd6c63228fe90ab"
 
   url "https://github.com/ailtonvivaz/trail/releases/download/v#{version}/Trail-#{version}.dmg"
   name "Trail"
